@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OrderApprovalSystem.API/OrderApprovalSystem.API.csproj" />
+  <Project Path="OrderApprovalSystem.Application/OrderApprovalSystem.Application.csproj" />
+  <Project Path="OrderApprovalSystem.Domain/OrderApprovalSystem.Domain.csproj" />
+  <Project Path="OrderApprovalSystem.Infrastructure/OrderApprovalSystem.Infrastructure.csproj" />
+</Solution>

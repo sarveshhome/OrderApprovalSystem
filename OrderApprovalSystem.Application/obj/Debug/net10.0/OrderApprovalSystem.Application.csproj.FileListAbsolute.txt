@@ -1,0 +1,15 @@
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/bin/Debug/net10.0/OrderApprovalSystem.Application.deps.json
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/bin/Debug/net10.0/OrderApprovalSystem.Application.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/bin/Debug/net10.0/OrderApprovalSystem.Application.pdb
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/bin/Debug/net10.0/OrderApprovalSystem.Domain.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/bin/Debug/net10.0/OrderApprovalSystem.Domain.pdb
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.csproj.AssemblyReference.cache
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.AssemblyInfoInputs.cache
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.AssemblyInfo.cs
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.csproj.CoreCompileInputs.cache
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApp.87548D47.Up2Date
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/refint/OrderApprovalSystem.Application.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/OrderApprovalSystem.Application.pdb
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Application/obj/Debug/net10.0/ref/OrderApprovalSystem.Application.dll

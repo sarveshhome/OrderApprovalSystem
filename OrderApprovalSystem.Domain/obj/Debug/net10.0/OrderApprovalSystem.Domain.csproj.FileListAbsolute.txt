@@ -1,0 +1,11 @@
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.AssemblyInfoInputs.cache
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.AssemblyInfo.cs
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.csproj.CoreCompileInputs.cache
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/bin/Debug/net10.0/OrderApprovalSystem.Domain.deps.json
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/bin/Debug/net10.0/OrderApprovalSystem.Domain.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/bin/Debug/net10.0/OrderApprovalSystem.Domain.pdb
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/refint/OrderApprovalSystem.Domain.dll
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/OrderApprovalSystem.Domain.pdb
+/Users/sarveshkumar/Practice/NetCore/OrderApprovalSystem/OrderApprovalSystem.Domain/obj/Debug/net10.0/ref/OrderApprovalSystem.Domain.dll
